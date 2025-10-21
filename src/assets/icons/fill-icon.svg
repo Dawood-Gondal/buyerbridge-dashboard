@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="40px" viewBox="0 0 42 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>fill-icon</title>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="fill-icon" transform="translate(1.490000, 1.000000)">
+            <line x1="16.0984732" y1="33.4216904" x2="21.941854" y2="33.4216904" id="Line-2" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(19.020164, 33.421690) rotate(-270.000000) translate(-19.020164, -33.421690) "></line>
+            <polyline id="Line-2-Copy-4" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(19.094198, 36.264238) rotate(-360.000000) translate(-19.094198, -36.264238) " points="16.9935586 34.8400803 19.0941978 37.6883957 21.1948371 34.8400803"></polyline>
+            <line x1="16.2465417" y1="4.26670532" x2="22.0899225" y2="4.26670532" id="Line-2" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(19.168232, 4.266705) rotate(-450.000000) translate(-19.168232, -4.266705) "></line>
+            <polyline id="Line-2-Copy-4" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(19.094198, 1.424158) rotate(-540.000000) translate(-19.094198, -1.424158) " points="16.9935586 -4.09131979e-14 19.0941978 2.84831543 21.1948371 -4.09127689e-14"></polyline>
+            <g id="ad-type-icon---single-copy" transform="translate(9.500000, 8.993559)">
+                <path d="M4.05,20 L15.95,20 C18.1867532,20 20,18.1867532 20,15.95 L20,4.05 C20,1.81324676 18.1867532,-4.10884904e-16 15.95,0 L4.05,0 C1.81324676,4.10884904e-16 -2.73923269e-16,1.81324676 0,4.05 L0,15.95 C2.73923269e-16,18.1867532 1.81324676,20 4.05,20 Z" id="Path" fill="#8F9EA6"></path>
+                <path d="M1,15.7675 L1,15.7675 L1,15.7675 L5.3869375,10.945 L9.2353375,15.064375 L15.1064313,8.2675 L19,12.681875 L19,14.95 C19,17.1867532 17.1867532,19 14.95,19 L4.2325,19 C2.44723955,19 1,17.5527605 1,15.7675 Z" id="Path" fill="#FFFFFF"></path>
+                <path d="M9.375,5.686875 C9.375,7.155625 8.1843125,8.34625 6.7155,8.34625 C5.2466875,8.34625 4.056,7.155625 4.056,5.686875 C4.056,4.2180625 5.2466875,3.027375 6.7155,3.027375 C8.1843125,3.027375 9.375,4.2180625 9.375,5.686875 Z" id="Path" stroke="#FFFFFF" stroke-width="1.6875" fill="#FFFFFF" stroke-linejoin="round"></path>
+            </g>
+            <line x1="31.8235735" y1="18.9783005" x2="37.6572246" y2="18.9783005" id="Line-2" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></line>
+            <polyline id="Line-2-Copy-4" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(37.578214, 18.904143) rotate(-90.000000) translate(-37.578214, -18.904143) " points="35.4740708 17.4823564 37.5782136 20.3259292 39.6823564 17.4823564"></polyline>
+            <line x1="1.34277541" y1="18.829985" x2="7.17642654" y2="18.829985" id="Line-2" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(4.259601, 18.829985) rotate(-180.000000) translate(-4.259601, -18.829985) "></line>
+            <polyline id="Line-2-Copy-4" stroke="#8F9EA6" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" transform="translate(1.421786, 18.904143) rotate(-270.000000) translate(-1.421786, -18.904143) " points="-0.682356363 17.4823564 1.4217864 20.3259292 3.52592916 17.4823564"></polyline>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="46px" height="47px" viewBox="0 0 46 47" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>target-people-icon</title>
+    <g id="SMPLAUPRO---Simple-Launch-Profiles" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Existing-New-Campaign-Fork-" transform="translate(-2589.000000, -1572.000000)" stroke="#909FA7" stroke-width="2">
+            <g id="Group-3" transform="translate(1753.000000, 1080.500000)">
+                <g id="Group-5" transform="translate(726.000000, 472.000000)">
+                    <g id="target-people-icon" transform="translate(110.000000, 20.000000)">
+                        <path d="M41,23 C41,32.941 32.941,41 23,41 C13.059,41 5,32.941 5,23 C5,13.059 13.059,5 23,5 C32.941,5 41,13.059 41,23 Z" id="Stroke-1"></path>
+                        <line x1="0" y1="23" x2="9" y2="23" id="Stroke-3"></line>
+                        <line x1="37" y1="23" x2="46" y2="23" id="Stroke-5"></line>
+                        <line x1="23" y1="0" x2="23" y2="9" id="Stroke-7"></line>
+                        <line x1="23" y1="37" x2="23" y2="46" id="Stroke-9"></line>
+                        <path d="M28,31 L28,27 C28,25.86 25.25,24.007 23.002,24.007 C20.754,24.007 18,25.86 18,27 L18,31" id="Stroke-11" stroke-linecap="round"></path>
+                        <path d="M23.0001,24 C21.1961,24 20.0001,22.465 20.0001,20.571 L20.0001,19.427 C20.0001,17.533 21.1961,15.998 23.0001,15.998 C24.8031,15.998 26.0001,17.533 26.0001,19.427 L26.0001,20.571 C26.0001,22.465 24.8041,24 23.0001,24 Z" id="Stroke-13"></path>
+                        <path d="M35,30 L35,28 C35,26.86 32.25,25.007 30.002,25.007" id="Stroke-15" stroke-linecap="round"></path>
+                        <path d="M28.7267,17.2867 C29.1027,17.1007 29.5307,16.9977 29.9997,16.9977 C31.8037,16.9977 32.9997,18.5247 32.9997,20.4087 L32.9997,21.5467 C32.9997,23.4307 31.8037,24.9997 29.9997,24.9997" id="Stroke-17" stroke-linecap="round"></path>
+                        <path d="M10.9989,30 L10.9989,28 C10.9989,26.86 13.7489,25.007 15.9969,25.007" id="Stroke-19" stroke-linecap="round"></path>
+                        <path d="M17.3175,17.3096 C16.9305,17.1096 16.4865,16.9976 15.9995,16.9976 C14.1955,16.9976 12.9985,18.5246 12.9985,20.4096 L12.9985,21.5466 C12.9985,23.4306 14.1955,24.9996 15.9985,24.9996" id="Stroke-21" stroke-linecap="round"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

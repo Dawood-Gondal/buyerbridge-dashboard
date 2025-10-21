@@ -1,0 +1,25 @@
+.product-radio-group {
+  &.v-input--selection-controls {
+    .v-input__control {
+      width: 100%;
+    }
+  }
+  &--col {
+    padding: 20px;
+    margin: 10px;
+    height: 100%;
+  }
+  .v-radio {
+    margin-bottom: 20px;
+    &.accent--text {
+      font-weight: 600;
+    }
+  }
+  label {
+    font-size: 18px;
+  }
+  p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}

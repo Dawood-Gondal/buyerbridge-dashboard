@@ -1,0 +1,17 @@
+on:
+  pull_request:
+    branches:
+      - master
+
+jobs:
+  add-staging-link:
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - uses: mshick/add-pr-comment@v2
+        with:
+          message: |
+            **Here's your staging environment for this PR**
+
+            [Link](http://bb-dashboard-staging-pr-${{github.event.number}}.s3-website-us-east-1.amazonaws.com/)

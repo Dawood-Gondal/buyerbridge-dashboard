@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="63px" height="50px" viewBox="0 0 63 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 56.3 (81716) - https://sketch.com -->
+    <title>campaign_icon</title>
+    <desc>Created with Sketch.</desc>
+    <g id="dealers-detail-call-tracking" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="call-tracking---new" transform="translate(-95.000000, -106.000000)" stroke-width="3">
+            <g id="campaign_icon" transform="translate(97.000000, 108.000000)">
+                <rect id="Rectangle" stroke="#08C4BA" x="10" y="24" width="14" height="22" rx="1"></rect>
+                <path d="M55,17 L55,45.1266192 C55,45.6089741 54.5848459,46 54.0727273,46 L4.92727273,46 C4.41515414,46 4,45.6089741 4,45.1266192 L4,17" id="Rectangle" stroke="#4A90E2"></path>
+                <polygon id="Rectangle" stroke="#08C4BA" stroke-linejoin="round" points="25.9151373 0 33.5756867 0 36 11 24 11"></polygon>
+                <rect id="Rectangle" stroke="#4A90E2" x="34" y="28" width="14" height="9" rx="1"></rect>
+                <polygon id="Rectangle-Copy-12" stroke="#08C4BA" stroke-linejoin="round" points="16.2325581 0 26 0 24.372093 11 12 11"></polygon>
+                <polygon id="Rectangle-Copy-18" stroke="#08C4BA" stroke-linejoin="round" points="6.3872679 0 16 0 11.5579134 11 0 11"></polygon>
+                <polygon id="Rectangle-Copy-16" stroke="#08C4BA" stroke-linejoin="round" transform="translate(40.000000, 5.500000) scale(-1, 1) translate(-40.000000, -5.500000) " points="37.1176471 0 47 0 44.6370443 11 33 11"></polygon>
+                <polygon id="Rectangle-Copy-17" stroke="#08C4BA" stroke-linejoin="round" transform="translate(51.000000, 5.500000) scale(-1, 1) translate(-51.000000, -5.500000) " points="49.4324324 0 59 0 54.6396396 11 43 11"></polygon>
+                <path d="M23.950495,11 L35.049505,11 C35.049505,14.3137085 32.564907,17 29.5,17 C26.435093,17 23.950495,14.3137085 23.950495,11 Z M35.9257426,11 L47.0247525,11 C47.0247525,14.3137085 44.5401545,17 41.4752475,17 C38.4103406,17 35.9257426,14.3137085 35.9257426,11 Z M11.9752475,11 L23.0742574,11 C23.0742574,14.3137085 20.5896594,17 17.5247525,17 C14.4598455,17 11.9752475,14.3137085 11.9752475,11 Z M0,11 L11.0990099,11 C11.0990099,14.3137085 8.6144119,17 5.54950495,17 C2.484598,17 0,14.3137085 0,11 Z M47.9009901,11 L59,11 C59,14.3137085 56.515402,17 53.450495,17 C50.3855881,17 47.9009901,14.3137085 47.9009901,11 Z" id="Combined-Shape" stroke="#08C4BA" stroke-linejoin="round"></path>
+            </g>
+        </g>
+    </g>
+</svg>

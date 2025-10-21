@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="15px" height="9px" viewBox="0 0 15 9" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>arrow off</title>
+    <defs>
+        <polygon id="path-1" points="6.82415689 2.89911217 8.43663341 1.19449414 15.3472471 8.5 8.43663341 15.8055059 6.82415689 14.1008878 12.122294 8.5"></polygon>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-2" transform="translate(-1.000000, -58.000000)">
+            <g id="Group" transform="translate(-1.000000, 52.500000)">
+                <g id="arrow-off" transform="translate(9.500000, 8.500000) rotate(-270.000000) translate(-9.500000, -8.500000) ">
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <use id="Shape" fill="#00A2EA" xlink:href="#path-1"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

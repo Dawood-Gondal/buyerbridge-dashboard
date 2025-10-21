@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="19px" viewBox="0 0 30 19" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>view preference/grid</title>
+    <g id="ui-elements-master" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="view-preference/grid" fill="#8F9EA6">
+            <path d="M6,0 L14,0 L14,8 L6,8 Z M17,0 L25,0 L25,8 L17,8 Z M6,11 L14,11 L14,19 L6,19 Z M17,11 L25,11 L25,19 L17,19 Z" id="Combined-Shape"></path>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,338 @@
+// part for DealerID_white_version
+.dealers-id {
+  &.container {
+    padding: 0;
+  }
+}
+.theme--light{
+  .dealer-info {
+    &.v-card.theme--light,
+    &.v-card,
+    .v-card{
+      color: #000;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      background-color: #ffffff;
+      .theme--light & {
+        background-color: #ffffff;
+      }
+    }
+  }
+}
+.dealer-info {
+  &.v-card.theme--light,
+  &.v-card,
+  .v-card{
+    color: #000;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    .theme--light & {
+      background-color: #ffffff;
+    }
+  }
+}
+
+.wrap-content {
+    padding-bottom: 15px;
+}
+
+.info-box.layout {
+ // background: #fff;
+  color: #c7ced2;
+  .theme--light & {
+    background: none;
+  }
+  dl {
+    padding: 0 47px;
+    dt {
+      display: block;
+    }
+    dd {
+      padding: 0 0 0 10px;
+      margin: 0 0 35px;
+      display: block;
+      font-size: 16px;
+      color: #909ea6;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+    i {
+      margin-left: 5px;
+    }
+  }
+}
+
+.grafic-block {
+  background: #fff;
+  .theme--light &,
+  &.v-card,
+  &.theme--light.v-card {
+    background: #fff;
+    color: #8f9ea6;
+    .theme--light & {
+      background: #fff;
+      color: #8f9ea6;
+    }
+  }
+  .graphic-ico {
+    margin: 0 auto 0;
+    width: 109px;
+    height: 109px;
+    border: 5px solid #fff;
+    position: relative;
+    border-radius: 50%;
+    background: #fff;
+    img {
+      vertical-align: top;
+    }
+    &.center {
+      margin-bottom: 45px;
+    }
+    .ttl {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      font-weight: 700;
+      font-size: 26px;
+      color: #c7ced2;
+      transform: translate(-50%, -50%);
+      letter-spacing: -2px;
+      font-family: "Roboto", Helvetica, sans-serif;
+      -webkit-transform: translate(-50%, -50%);
+      -moz-transform: translate(-50%, -50%);
+      -ms-transform: translate(-50%, -50%);
+      -o-transform: translate(-50%, -50%);
+    }
+  }
+  .title-list {
+    font-weight: 700;
+    color: #8f9ea6;
+    display: block;
+    margin: 0 0 10px;
+    font-size: 15px;
+  }
+  .item-list {
+    padding: 0;
+    list-style: none;
+    margin: 0;
+    li {
+      position: relative;
+      padding: 0 0 3px 25px;
+      &.disabled {
+        color: #c7ced2;
+        .v-icon {
+          display: none;
+        }
+      }
+    }
+    .v-icon {
+      position: absolute;
+      left: 0;
+      top: -2px;
+      &.small-ico {
+        top: 2px;
+        left: 2px;
+        font-size: 18px;
+      }
+    }
+  }
+  .wrap {
+    width: 100%;
+    padding-left: 33%;
+  }
+  .v-btn.btn-list,
+  .btn-list {
+    text-transform: none;
+    margin: 0 9px;
+    font-size: 12px;
+    font-weight: 700;
+    height: auto;
+    color: #fff;
+    display: inline-block;
+    text-align: center;
+    box-shadow: none;
+    min-width: 120px;
+    padding: 2px 3px;
+  }
+  .flex {
+    position: relative;
+    z-index: 1;
+  }
+  .edge-circle {
+      z-index: 2;
+  }
+  .decor {
+    font-size: 0;
+    position: absolute;
+    height: 58px;
+    width: 178%;
+    top: 50px;
+    left: 50%;
+    overflow: hidden;
+    z-index: -1;
+    transform: translateX(-50%);
+    &:before {
+      content: '';
+      border: 8px solid #c7ced2;
+      border-radius: 50%;
+      top: 0;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 1000%;
+      width: 190%;
+      -webkit-transform: translateX(-50%);
+      -moz-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+      -o-transform: translateX(-50%);
+    }
+  }
+}
+
+.v-alert.alert-custom {
+  background-color: #fafafa;
+  border: none;
+  color: #8f9ea6;
+  border: none;
+  font-size: 16px;
+  border-left: 27px solid #f44336;
+  border-color: #f44336 !important;
+  &.v-alert.alert-custom {
+    border-color: #f44336 !important;
+  }
+  .v-icon.v-alert__icon {
+    color: #fff;
+    background: #f44336;
+    padding: 8px;
+    font-size: 18px;
+  }
+  >div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .v-btn {
+    font-size: 20px;
+    height: 50px;
+    min-width: 252px;
+    text-transform: none;
+    font-weight: 600;
+    margin-left: 20px;
+  }
+}
+.collapse__wrapper{
+  overflow: hidden;
+}
+.panel-onboard{
+  overflow: hidden;
+  .status-block{
+    transition:  margin 0.5s;
+  }
+  .status-block.active{
+
+    margin-left:60px !important;
+  }
+  .collapse__wrapper{
+    display: block !important;
+  }
+}
+
+.form-filter {
+  margin: 0;
+}
+
+
+
+//part for dealerID_blue_version
+.dealer-id2 {
+  padding: 0;
+  position: relative;
+  z-index: 1;
+  &.container {
+    padding: 0;
+  }
+  &:after {
+    content: '';
+    background: #3b74b2;
+    top: -24px;
+    bottom: -55px;
+    left: -9999px;
+    right: -9999px;
+    position: absolute;
+    z-index: -1;
+  }
+  .grafic-block {
+    background: #3b74b2;
+    color: white;
+    .graphic-ico {
+        border: 20px solid #3b74b2;
+        background: #3b74b2;
+        width: 180px;
+        height: 180px;
+        &.center {
+            margin-bottom: 0px;
+        }
+    }
+    .decor {
+        height: 69px;
+        top: 130px;
+        &:before {
+            // top: 20px;
+            border: 8px solid #5a9ec9;
+        }
+    }
+    .ttl {
+        color: white;
+    }
+
+    .title-list {
+        color: white;
+    }
+    .item-list {
+        font-size: 17px;
+        li.disabled {
+            color: #5a9ec9;
+        }
+        .v-icon {
+            left: -40px;
+            &.small-ico {
+                top: 0px;
+                font-size: 20px;
+                padding-top: 4px;
+                padding-bottom: 4px;
+            }
+        }
+        .btn-list {
+            margin: 0;
+            font-size: 16px;
+            font-weight: inherit;
+            padding-left: 13px;
+            padding-right: 13px;
+        }
+    }
+    .wrap {
+        margin-top: 25px;
+        padding-left: 28%;
+    }
+    hr {
+        overflow: visible;
+        //background-color: orange;
+        border: 3px solid orange;
+        border-radius: 10px;
+        transform: rotate(90deg);
+        -webkit-transform: rotate(90deg);
+        -moz-transform: rotate(90deg);
+        -ms-transform: rotate(90deg);
+        -o-transform: rotate(90deg);
+        width: 145px;
+        transform-origin: left;
+    }
+    .v-progress-circular__underlay {
+        stroke: white;
+    }
+  }
+}

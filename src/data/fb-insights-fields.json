@@ -1,0 +1,264 @@
+{
+    "unique_outbound_clicks": {
+        "sum": {
+            "field": "unique_outbound_clicks_outbound_click",
+            "missing": 0
+        }
+    },
+    "outbound_clicks": {
+        "sum": {
+            "field": "outbound_clicks_outbound_click",
+            "missing": 0
+        }
+    },
+    "video_views": {
+        "sum": {
+            "field": "video_view",
+            "missing": 0
+        }
+    },
+    "unique_video_plays": {
+        "sum": {
+            "field": "unique_video_view",
+            "missing": 0
+        }
+    },
+    "video_10_sec_plays": {
+        "sum": {
+            "field": "video_10_sec_watched_video_view",
+            "missing": 0
+        }
+    },
+    "video_30_sec_plays": {
+        "sum": {
+            "field": "video_30_sec_watched_video_view",
+            "missing": 0
+        }
+    },
+    "video_plays": {
+        "sum": {
+            "field": "video_play_video_view",
+            "missing": 0
+        }
+    },
+    "video_thruplays": {
+        "sum": {
+            "field": "video_thruplay_watched_video_view",
+            "missing": 0
+        }
+    },
+    "website_leads": {
+        "sum": {
+            "field": "offsite_conversion_fb_pixel_lead",
+            "missing": 0
+        }
+    },
+    "unique_website_leads": {
+        "sum": {
+            "field": "unique_offsite_conversion_fb_pixel_lead",
+            "missing": 0
+        }
+    },
+    "content_views": {
+        "sum": {
+            "field": "offsite_conversion_fb_pixel_view_content",
+            "missing": 0
+        }
+    },
+    "unique_content_views": {
+        "sum": {
+            "field": "unique_offsite_conversion_fb_pixel_view_content",
+            "missing": 0
+        }
+    },
+    "landing_page_views": {
+        "sum": {
+            "field": "landing_page_view",
+            "missing": 0
+        }
+    },
+    "link_clicks": {
+        "sum": {
+            "field": "link_click",
+            "missing": 0
+        }
+    },
+    "leads": {
+        "sum": {
+            "field": "lead",
+            "missing": 0
+        }
+    },
+    "unique_leads": {
+        "sum": {
+            "field": "unique_lead",
+            "missing": 0
+        }
+    },
+    "form_leads": {
+        "sum": {
+            "field": "leadgen_other",
+            "missing": 0
+        }
+    },
+    "unique_form_leads": {
+        "sum": {
+            "field": "unique_leadgen_other",
+            "missing": 0
+        }
+    },
+    "spend": {
+        "sum": {
+            "field": "spend",
+            "missing": 0
+
+        }
+    },
+    "clicks": {
+        "sum": {
+            "field": "clicks",
+            "missing": 0
+        }
+    },
+    "unique_clicks": {
+        "sum": {
+            "field": "unique_clicks",
+            "missing": 0
+        }
+    },
+    "reach": {
+        "sum": {
+            "field": "reach",
+            "missing": 0
+        }
+    },
+    "impressions": {
+        "sum": {
+            "field": "impressions",
+            "missing": 0
+        }
+    },
+    "frequency": {
+        "bucket_script": {
+            "buckets_path": {
+                "reach": "reach",
+                "impressions": "impressions"
+            },
+            "script": "params.reach == 0 ? 0 : params.impressions / params.reach",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpm": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "impressions": "impressions"
+            },
+            "script": "params.impressions == 0 ? 0 : params.spend / ( params.impressions / 1000 )",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpc": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "clicks": "clicks"
+            },
+            "script": "params.clicks == 0 ? 0 : params.spend / params.clicks",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpoc": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "outbound_clicks": "outbound_clicks"
+            },
+            "script": "params.outbound_clicks == 0 ? 0 : params.spend / params.outbound_clicks",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpuoc": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "unique_outbound_clicks": "unique_outbound_clicks"
+            },
+            "script": "params.unique_outbound_clicks == 0 ? 0 : params.spend / params.unique_outbound_clicks",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "ctr": {
+        "bucket_script": {
+            "buckets_path": {
+                "impressions": "impressions",
+                "clicks": "clicks"
+            },
+            "script": "params.impressions == 0 ? 0 : params.clicks / params.impressions",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "uocctr": {
+        "bucket_script": {
+            "buckets_path": {
+                "reach": "reach",
+                "unique_outbound_clicks": "unique_outbound_clicks"
+            },
+            "script": "params.reach == 0 ? 0 : params.unique_outbound_clicks / params.reach",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cplpv": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "landing_page_views": "landing_page_views"
+            },
+            "script": "params.landing_page_views == 0 ? 0 : params.spend / params.landing_page_views",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpl": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "website_leads": "website_leads",
+                "form_leads": "form_leads"
+            },
+            "script": "( params.website_leads + params.form_leads ) == 0 ? 0 : params.spend / ( params.website_leads + params.form_leads )",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpul": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "unique_website_leads": "unique_website_leads",
+                "unique_form_leads": "unique_form_leads"
+            },
+            "script": "( params.unique_website_leads + params.unique_form_leads ) == 0 ? 0 : params.spend / ( params.unique_website_leads + params.unique_form_leads )",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpl_website": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "website_leads": "website_leads",
+                "form_leads": "form_leads"
+            },
+            "script": "params.website_leads == 0 ? 0 : params.spend / params.website_leads",
+            "gap_policy": "insert_zeros"
+        }
+    },
+    "cpl_form": {
+        "bucket_script": {
+            "buckets_path": {
+                "spend": "spend",
+                "form_leads": "form_leads"
+            },
+            "script": "params.form_leads == 0 ? 0 : params.spend /params.form_leads",
+            "gap_policy": "insert_zeros"
+        }
+    }
+}

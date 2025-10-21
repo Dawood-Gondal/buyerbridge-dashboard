@@ -1,0 +1,232 @@
+@import "variables";
+
+@font-face {
+  font-family: '#{$icomoon-font-family}';
+  src:
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.ttf?wcvvcm') format('truetype'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.woff?wcvvcm') format('woff'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.svg?wcvvcm##{$icomoon-font-family}') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="bb-icon-"], [class*=" bb-icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: '#{$icomoon-font-family}' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bb-icon-library {
+  &:before {
+    content: $bb-icon-library;
+    color: #8f9ea6;
+  }
+}
+.bb-icon-analyzer {
+  &:before {
+    content: $bb-icon-analyzer;
+    color: #8f9ea6;
+  }
+}
+.bb-icon-facebook {
+  &:before {
+    content: $bb-icon-facebook;
+  }
+}
+.bb-icon-microsoft {
+  &:before {
+    content: $bb-icon-microsoft;
+  }
+}
+.bb-icon-snapchat {
+  &:before {
+    content: $bb-icon-snapchat;
+  }
+}
+.bb-icon-tiktok {
+  &:before {
+    content: $bb-icon-tiktok;
+  }
+}
+.bb-icon-pinterest {
+  &:before {
+    content: $bb-icon-pinterest;
+  }
+}
+.bb-icon-google {
+  &:before {
+    content: $bb-icon-google;
+  }
+}
+.bb-icon-user {
+  &:before {
+    content: $bb-icon-user;
+  }
+}
+.bb-icon-tools {
+  &:before {
+    content: $bb-icon-tools;
+  }
+}
+.bb-icon-people {
+  &:before {
+    content: $bb-icon-people;
+  }
+}
+.bb-icon-puzzle-piece {
+  &:before {
+    content: $bb-icon-puzzle-piece;
+  }
+}
+.bb-icon-puzzle {
+  &:before {
+    content: $bb-icon-puzzle;
+  }
+}
+.bb-icon-chevron-down {
+  &:before {
+    content: $bb-icon-chevron-down;
+  }
+}
+.bb-icon-chevron-left {
+  &:before {
+    content: $bb-icon-chevron-left;
+  }
+}
+.bb-icon-chevron-right {
+  &:before {
+    content: $bb-icon-chevron-right;
+  }
+}
+.bb-icon-chevron-up {
+  &:before {
+    content: $bb-icon-chevron-up;
+  }
+}
+.bb-icon-car {
+  &:before {
+    content: $bb-icon-car;
+  }
+}
+.bb-icon-copy {
+  &:before {
+    content: $bb-icon-copy;
+  }
+}
+.bb-icon-dashboard {
+  &:before {
+    content: $bb-icon-dashboard;
+  }
+}
+.bb-icon-dealer {
+  &:before {
+    content: $bb-icon-dealer;
+  }
+}
+.bb-icon-download {
+  &:before {
+    content: $bb-icon-download;
+  }
+}
+.bb-icon-edit {
+  &:before {
+    content: $bb-icon-edit;
+  }
+}
+.bb-icon-funnel {
+  &:before {
+    content: $bb-icon-funnel;
+  }
+}
+.bb-icon-gear {
+  &:before {
+    content: $bb-icon-gear;
+  }
+}
+.bb-icon-hambuger {
+  &:before {
+    content: $bb-icon-hambuger;
+  }
+}
+.bb-icon-handshake {
+  &:before {
+    content: $bb-icon-handshake;
+  }
+}
+.bb-icon-link {
+  &:before {
+    content: $bb-icon-link;
+  }
+}
+.bb-icon-marketplace {
+  &:before {
+    content: $bb-icon-marketplace;
+  }
+}
+.bb-icon-performance {
+  &:before {
+    content: $bb-icon-performance;
+  }
+}
+.bb-icon-play {
+  &:before {
+    content: $bb-icon-play;
+  }
+}
+.bb-icon-reports {
+  &:before {
+    content: $bb-icon-reports;
+  }
+}
+.bb-icon-see-more {
+  &:before {
+    content: $bb-icon-see-more;
+  }
+}
+.bb-icon-share {
+  &:before {
+    content: $bb-icon-share;
+  }
+}
+.bb-icon-stats {
+  &:before {
+    content: $bb-icon-stats;
+  }
+}
+.bb-icon-building {
+  &:before {
+    content: $bb-icon-building;
+  }
+}
+.bb-icon-megaphone {
+  &:before {
+    content: $bb-icon-megaphone;
+  }
+}
+.bb-icon-people1 {
+  &:before {
+    content: $bb-icon-people1;
+  }
+}
+.bb-icon-inventory {
+  &:before {
+    content: $bb-icon-inventory;
+  }
+}
+.bb-icon-meta {
+    &:before {
+      content: $bb-icon-meta;
+      color: #8f9ea6;
+    }
+  }
+

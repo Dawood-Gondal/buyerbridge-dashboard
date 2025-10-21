@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Dealers United",
+        "primary_domain" : "https://app.dealersunited.com",
+        "colors": {
+            "primary" : "#f52433"
+        },
+        "asset_urls" : {
+            "small_logo": "https://res.cloudinary.com/du/image/upload/v1540410008/email_assets/DU-logo.png",
+            "icon": "https://res.cloudinary.com/du/image/upload/v1586279203/resellers/dealers-united-icon.png",
+            "navbar_logo": "https://res.cloudinary.com/du/image/upload/v1540411860/email_assets/du-logo-white-red-shield-400px.png"
+        }
+    },
+    {
+        "name": "Drivonic",
+        "primary_domain" : "https://dynamic.drivonic.com",
+        "colors": {
+            "primary": "#FF6900"
+        },
+        "asset_urls" : {
+            "small_logo": "https://res.cloudinary.com/du/image/upload/v1588688944/resellers/drivonic-logo.png",
+            "icon": "https://res.cloudinary.com/du/image/upload/v1588688954/resellers/drivonic-icon.png",
+            "navbar_logo": "https://res.cloudinary.com/du/image/upload/v1588688944/resellers/drivonic-logo-white.png"
+        }
+    },
+    {
+        "name": "Accelerated Dealer Services",
+        "primary_domain" : "https://results.adsokc.com",
+        "colors": {
+            "primary": "#03798A"
+        },
+        "asset_urls" : {
+            "small_logo": "https://res.cloudinary.com/du/image/upload/v1590685468/resellers/ads-logo.svg",
+            "icon": "https://res.cloudinary.com/du/image/upload/v1590685468/resellers/ads-icon.svg",
+            "navbar_logo": "https://res.cloudinary.com/du/image/upload/v1590685468/resellers/ads-logo-white.svg"
+        }
+    },
+    {
+        "name": "Dealer Jazz",
+        "primary_domain" : "https://social.dealerjazz.com",
+        "colors": {
+            "primary": "#f47b20"
+        },
+        "asset_urls" : {
+            "small_logo": "https://res.cloudinary.com/du/image/upload/v1591713387/resellers/dealer-jazz-logo-white.svg",
+            "icon": "https://res.cloudinary.com/du/image/upload/v1591713371/resellers/dealer-jazz-icon.svg",
+            "navbar_logo": "https://res.cloudinary.com/du/image/upload/v1591713387/resellers/dealer-jazz-logo-white.svg"
+        }
+    },
+    {
+        "name": "Social Hub",
+        "primary_domain" : "https://socialhub.clikdata.com/",
+        "colors": {
+            "primary": "#D62C3B"
+        },
+        "asset_urls" : {
+            "small_logo": "https://res.cloudinary.com/du/image/upload/v1594137183/resellers/social-hub-logo.svg",
+            "icon": "https://res.cloudinary.com/du/image/upload/v1594137183/resellers/social-hub-icon.svg",
+            "navbar_logo": "https://res.cloudinary.com/du/image/upload/v1594137183/resellers/social-hub-logo-white.svg"
+        }
+    }
+]

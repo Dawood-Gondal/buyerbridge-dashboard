@@ -1,0 +1,101 @@
+/* SLIDE OUT START */
+.slide-out-leave-active {
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide-out-leave {
+    transform: translateX(0);
+}
+
+.slide-out-leave-to {
+    transform: translateX(100%);
+}
+
+/* SLIDE OUT END */
+
+/* HEIGHT SLIDE START */
+.slide-enter-active {
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in;
+}
+
+.slide-leave-active {
+  transition-duration: 0.3s;
+  transition-timing-function: cubic-bezier(0, 1, 0.5, 1);
+}
+
+.slide-enter-to, .slide-leave {
+  max-height: 100px;
+  overflow: hidden;
+}
+
+.slide-enter, .slide-leave-to {
+  overflow: hidden;
+  max-height: 0;
+}
+/* HEIGHT SLIDE END */
+
+
+/* FADE OUT START */
+.fade-enter-active {
+    transition: opacity 0.3s ease-in-out;
+}
+
+.fade-enter-to {
+    opacity: 1;
+}
+
+.fade-enter {
+    opacity: 0;
+}
+/* FADE OUT END */
+
+/* FROM OLD STYLUS */
+.collapse-enter-active, .collapse-leave-active {
+  will-change: height, opacity;
+  transition: height 0.3s ease, opacity .3s ease;
+  overflow: hidden;
+}
+.collapse-enter, .collapse-leave-to {
+  height: 0 !important;
+  opacity: 0;
+}
+
+.collapse {
+  margin-bottom: 30px;
+  &__trigger {
+    padding: 10px;
+    background: dodgerblue;
+    color: #fff;
+    cursor: pointer;
+  }
+  &__content {
+    padding: 20px;
+    border: solid 1px #e9e9e9;
+  }
+}
+/* FROM OLD STYLUS */
+
+
+/* FLASH ON LOAD START */
+.flash-on-load--warning {
+    animation: FlashOnLoadWarning 1s ease-in-out forwards;
+}
+
+@keyframes FlashOnLoadWarning {
+    from {
+        background-color: $coral;
+    }
+}
+
+
+.flash-on-load--success {
+    animation: FlashOnLoadSuccess 1s ease-in-out forwards;
+}
+
+@keyframes FlashOnLoadSuccess {
+    from {
+        background-color: $green;
+    }
+}
+/* FLASH ON LOAD END */

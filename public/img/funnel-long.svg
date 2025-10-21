@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="786px" height="362px" viewBox="0 0 786 362" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>funnel</title>
+    <desc>Created with Sketch.</desc>
+    <g id="stats" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="funnel">
+            <polygon id="Rectangle" fill="#00A2EA" fill-rule="nonzero" points="0 0 582 0 582 100 0 100"></polygon>
+            <path d="M581.5,0.5 L581.5,99.5 L785.5,99.5 L785.5,0.5 L581.5,0.5 Z" id="Rectangle-Copy-6" stroke="#00A2EA" fill-rule="nonzero"></path>
+            <path d="M506.5,132.5 L506.5,231.5 L704.5,231.5 L704.5,132.5 L506.5,132.5 Z" id="Rectangle-Copy-8" stroke="#00A2EA" fill-rule="nonzero"></path>
+            <path d="M424.5,262.5 L424.5,361.5 L622.5,361.5 L622.5,262.5 L424.5,262.5 Z" id="Rectangle-Copy-9" stroke="#00A2EA" fill-rule="nonzero"></path>
+            <polygon id="Rectangle" fill="#038AC6" fill-rule="nonzero" points="0.757713136 100 580.82728 100 508.086819 132 76.8163288 132"></polygon>
+            <polygon id="Rectangle-Copy-3" fill="#038AC6" fill-rule="nonzero" points="77 232 506.838156 232 425.758772 262 158.661419 262"></polygon>
+            <polygon id="Rectangle-Copy" fill="#00A2EA" fill-rule="nonzero" points="76.7578947 132 507.076961 132 507.076961 232 76.7578947 232"></polygon>
+            <polygon id="Rectangle-Copy-2" fill="#00A2EA" fill-rule="nonzero" points="158 262 425 262 425 362 158 362"></polygon>
+            <line x1="622.5" y1="262.5" x2="704.5" y2="231.5" id="Line-2" stroke="#00A2EA" stroke-linecap="square"></line>
+            <line x1="704.5" y1="132.5" x2="785.5" y2="99.5" id="Line-2-Copy" stroke="#00A2EA" stroke-linecap="square"></line>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,14 @@
+import HTTP from '@/http';
+
+/**
+ * Gets the details of the agency TikTok token
+ *
+ * @param {Number} config
+ * @returns {Array}
+ */
+async function getTokenStatus(agency_id) {
+    const response = await (new HTTP).get(`agencies/${agency_id}/platforms/tiktok/get_token_status`);
+    return response.data || [];
+}
+
+export default getTokenStatus;

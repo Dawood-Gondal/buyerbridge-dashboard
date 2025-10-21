@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="54px" height="32px" viewBox="0 0 54 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 10</title>
+    <g id="Asset-Library---NP" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="BuyerBridge-ad-library" transform="translate(-775.000000, -1190.000000)" stroke="#8F9EA6" stroke-width="1.25">
+            <g id="Group-33" transform="translate(406.000000, 1119.000000)">
+                <g id="Group-17" transform="translate(323.000000, 37.000000)">
+                    <g id="Group-10" transform="translate(47.000000, 35.000000)">
+                        <g id="Group-2-Copy-2" transform="translate(36.000000, 7.000000)">
+                            <polygon id="Path" fill="#FFFFFF" points="0 16 16 16 16 0 0 0"></polygon>
+                            <polyline id="Path" points="0 13 3.8995 9.142 7.3203 12.4375 12.53905 7 16 10.5315"></polyline>
+                            <path d="M7,5.000047 C7,6.10460389 6.10457793,7 5,7 C3.89542207,7 3,6.10460389 3,5.000047 C3,3.89544312 3.89542207,3 5,3 C6.10457793,3 7,3.89544312 7,5.000047 Z" id="Path"></path>
+                        </g>
+                        <g id="Group-2-Copy-3" transform="translate(0.000000, 7.000000)">
+                            <polygon id="Path" fill="#FFFFFF" points="-0.2 16 15.8 16 15.8 0 -0.2 0"></polygon>
+                            <polyline id="Path" points="-0.2 13 3.6995 9.142 7.1203 12.4375 12.33905 7 15.8 10.5315"></polyline>
+                            <path d="M7.8,5.000047 C7.8,6.10460389 6.90457793,7 5.8,7 C4.69542207,7 3.8,6.10460389 3.8,5.000047 C3.8,3.89544312 4.69542207,3 5.8,3 C6.90457793,3 7.8,3.89544312 7.8,5.000047 Z" id="Path"></path>
+                        </g>
+                        <g id="Group-2-Copy" transform="translate(12.000000, 0.000000)">
+                            <polygon id="Path" fill="#FFFFFF" points="0 30 30 30 30 0 0 0"></polygon>
+                            <polyline id="Path" points="0 25.15125 7.3115625 17.9175 13.7255625 24.0965625 23.5107188 13.90125 30 20.5228125"></polyline>
+                            <path d="M14.0625,8.5303125 C14.0625,10.7334375 12.2764688,12.519375 10.07325,12.519375 C7.87003125,12.519375 6.084,10.7334375 6.084,8.5303125 C6.084,6.32709375 7.87003125,4.5410625 10.07325,4.5410625 C12.2764688,4.5410625 14.0625,6.32709375 14.0625,8.5303125 Z" id="Path"></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

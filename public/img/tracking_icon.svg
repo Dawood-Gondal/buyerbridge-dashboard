@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="50px" height="50px" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 56.3 (81716) - https://sketch.com -->
+    <title>tracking_icon</title>
+    <desc>Created with Sketch.</desc>
+    <g id="dealers-detail-call-tracking" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="call-tracking---new" transform="translate(-246.000000, -106.000000)">
+            <g id="tracking_icon" transform="translate(238.000000, 98.000000)">
+                <path d="M33,47.1428571 C40.8108843,47.1428571 47.1428571,40.8108843 47.1428571,33 C47.1428571,25.1891157 40.8108843,18.8571429 33,18.8571429 C25.1891157,18.8571429 18.8571429,25.1891157 18.8571429,33 C18.8571429,36.9054422 20.4401361,40.4411564 22.9994898,43.0005102" id="Oval" stroke="#0AE1C0" stroke-width="3" transform="translate(33.000000, 33.000000) scale(-1, 1) rotate(-225.000000) translate(-33.000000, -33.000000) "></path>
+                <path d="M33,56.075188 C45.7440744,56.075188 56.075188,45.7440744 56.075188,33 C56.075188,20.2559256 45.7440744,9.92481203 33,9.92481203 C20.2559256,9.92481203 9.92481203,20.2559256 9.92481203,33 C9.92481203,39.3720372 12.5075904,45.1408342 16.6833781,49.3166219 L29.9883914,36.0116086" id="Oval" stroke="#4A90E2" stroke-width="3" transform="translate(33.000000, 33.000000) scale(-1, 1) rotate(-225.000000) translate(-33.000000, -33.000000) "></path>
+                <circle id="Oval" stroke="#4A90E2" stroke-width="3" transform="translate(33.000000, 33.000000) scale(-1, 1) rotate(-225.000000) translate(-33.000000, -33.000000) " cx="33" cy="33" r="4.21804511"></circle>
+                <path d="" id="Path-4" stroke="#979797" transform="translate(49.316622, 16.683378) scale(-1, 1) rotate(-225.000000) translate(-49.316622, -16.683378) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

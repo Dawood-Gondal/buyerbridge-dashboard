@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63.1 (92452) - https://sketch.com -->
+    <title>indicator-success</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard" transform="translate(-148.000000, -238.000000)" fill="#A2CF75">
+            <g id="indicator-success" transform="translate(148.000000, 238.000000)">
+                <path d="M9,0 C13.9705627,0 18,4.02943725 18,9 C18,13.9705627 13.9705627,18 9,18 C4.02943725,18 0,13.9705627 0,9 C0,4.02943725 4.02943725,0 9,0 Z M13.4460341,5.5 L8.28563783,10.6353196 L5.61883964,8.10819126 L4,9.53293481 L8.09972004,13.5 L14.878956,6.9399369 L13.4460341,5.5 Z" id="Combined-Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

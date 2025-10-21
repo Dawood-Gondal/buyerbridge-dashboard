@@ -1,0 +1,363 @@
+.title-block {
+    font-size: 18px;
+}
+
+.showing-title {
+    font-size: 16px;
+}
+
+.search {
+    .v-icon {
+        font-size: 21px;
+    }
+}
+
+.dealers-onboarding-radio-group {
+    .v-input--selection-controls__input {
+        display: none;
+    }
+    .v-label {
+        padding: 8px;
+        justify-content: center;
+        width: 137px;
+        border-right: 1px solid #00a2ea;
+        color: #8f9ea6;
+        font-size: 14px;
+    }
+    .accent--text {
+        .v-label {
+            background-color: #00a2ea;
+            color: #fff;
+        }
+    }
+    .v-input--radio-group__input {
+        border-radius: 5px;
+        border: 1px solid #00a2ea;
+    }
+}
+
+.dealers-onboarding-bar {
+    .v-btn {
+        color: #8f9ea6;
+    }
+}
+
+
+.dealers-onboarding-checkbox {
+    .v-icon {
+        display: none;
+    }
+    .v-input {
+        margin-right: 35px;
+    }
+    .v-input--selection-controls__input {
+        position: relative;
+        &:before {
+            content: '';
+            background-color: #f3f5f6;
+            transform: translate(-50%, -50%);
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 21px;
+            height: 21px;
+            border-radius: 100%;
+        }
+        &:after {
+            content: '✔';
+            transform: translate(-50%, -50%);
+            top: 50%;
+            left: 50%;
+            position: absolute;
+            color: #fff;
+            display: none;
+        }
+    }
+    .v-input--is-label-active {
+        .v-input--selection-controls__input {
+            &:before {
+                background-color: #00a2ea;
+            }
+            &:after {
+                display: block;
+            }
+        }
+    }
+    .v-label {
+        color: #8f9ea6;
+        font-size: 14px;
+    }
+}
+
+
+.blacklist-numbers {
+    .v-btn--floating.v-btn--small{
+        width:20px;
+        height:20px;
+        margin-top:25px;
+        i {
+            color:white;
+        }
+    }
+}
+
+.dealers-onboarding-pagination {
+    .v-pagination__item {
+        background: none;
+        color: #8f9ea6;
+        border-radius: 0;
+        box-shadow: none;
+        &.primary {
+            background-color: inherit !important;
+            border: 1px solid #00a2ea;
+            font-size: 21px;
+            color: #00a2ea;
+        }
+        &.active {
+            border-radius: none  !important;
+
+        }
+        &:focus {
+            outline: none;
+        }
+    }
+    .v-pagination__navigation {
+        background: none;
+        color: #8f9ea6;
+        border-radius: 0;
+        box-shadow: none;
+        .v-icon {
+            color: inherit;
+        }
+    }
+}
+.theme--light{
+    .title-toolbar{
+        background: none;
+        .v-toolbar__content{
+            height: auto !important;
+        }
+    }
+    .dealers-onboarding-cards{
+        overflow: hidden;
+        background: #fff;
+         .v-card{
+             font-size: 12px;
+             color: #8f9ea6;
+             .box-all-w,
+             .wrap{
+                 display:flex;
+                 width: 100%;
+                 align-items: stretch;
+                 position: relative;
+                 > .box:nth-child(1){
+                     width:10%;
+                 }
+                 > .box:nth-child(2){
+                     width:30%;
+                 }
+                 > .box:nth-child(3){
+                     width:30%;
+                 }
+                 > .box:nth-child(4){
+                     width:30%;
+                 }
+                 .box{
+                     float: left;
+                     margin: 0 1%;
+                     .holder{
+                         width:32px;
+                         height:32px;
+                         margin: 0 auto;
+                         display: flex;
+                         justify-content: center;
+                         align-items:center;
+                         &.green-1{
+                             background: #A2CF75;
+                         }
+                         &.red-1{
+                             background: #ee5643;
+                         }
+                         &.blue-1{
+                             background : #00a2ea;
+                         }
+                         &.orange-1{
+                              background : #fa9b00;
+                          }
+                     }
+                     &.last {
+                         .v-badge{
+                             position:relative;
+                             top: 50%;
+                             transform:translateY(-50%);
+                         }
+                         .v-badge__badge{
+                             right: -10px;
+                             top: -5px;
+                             font-size:12px;
+                             &:after{
+                                 position:absolute;
+                                 border-radius: 50%;
+                                 width: 100%;
+                                 height: 100%;
+                                 top: 0;
+                                 left: 0;
+                                 border:2px solid #fff;
+                                 content :'';
+                             }
+                         }
+                     }
+                 }
+             }
+        }
+    }
+    .onboard{
+        .v-toolbar{
+            box-shadow:none;
+        }
+    }
+}
+.first-line-toolbar{
+    .v-text-field__details{
+        position: absolute;
+        top: 100%;
+        padding: 10px 0 0;
+    }
+    .v-input__slot{
+        margin: 0;
+    }
+
+}
+/* .v-list__tile__content{
+    overflow: inherit;
+} */
+.theme--light{
+    &.v-card{
+        color: rgba(0,0,0,0.87)
+    }
+}
+.btn-box{
+    text-align: center;
+    .v-btn{
+        margin: 0 auto;
+        display: inline-block;
+    }
+    .v-icon {
+        color: $gray !important;
+    }
+    a.v-btn {
+        display: inline-flex;
+    }
+    span{
+        display: block;
+        font-size:9px;
+        text-transform: uppercase
+    }
+}
+.title-toolbar{
+    background:none !important;
+    h2{
+        color: #8F9EA6;
+        font-size:18px !important;
+    }
+    .v-toolbar__content{
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    .download{
+        font-size:9px;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: #8F9EA6;
+        svg{
+                display: block;
+                margin: 0 auto 3px;
+            }
+        .text{
+
+        }
+    }
+}
+    .v-menu__content{
+        .v-select-list,
+        .v-list{
+            background: #fff !important;
+            color: #8F9EA6 !important;
+        }
+    }
+
+.bar-filter{
+    display: flex;
+    background: #fff;
+    color: #8f9ea6;
+    align-items: flex-end;
+    .v-input__slot{
+        margin: 0 !important;
+    }
+    .caption{
+        display: block;
+    }
+}
+.theme--light .v-btn__content .v-icon{
+    color: #8f9ea6;
+}
+
+    .bar-lines-4{
+        position: relative;
+        &:after{
+            content:'';
+            position: absolute;
+            left:25%;
+            top: 0;
+            height: 100%;
+            width: 1px;
+            background: #fff;
+            z-index:2;
+        }
+        &:before{
+            content:'';
+            position: absolute;
+            left:50%;
+            top: 0;
+            height: 100%;
+            width: 1px;
+            background: #fff;
+            z-index:2;
+        }
+        .v-progress-linear__bar{
+            &:after{
+                content:'';
+                position: absolute;
+                left:75%;
+                top: 0;
+                height: 100%;
+                width: 1px;
+                background: #fff;
+                z-index:1;
+            }
+        }
+    }
+        .bar-lines-3{
+            position: relative;
+            &:after{
+                content:'';
+                position: absolute;
+                left:33.3%;
+                top: 0;
+                height: 100%;
+                width: 1px;
+                background: #fff;
+                z-index:2;
+            }
+            &:before{
+                content:'';
+                position: absolute;
+                left:66.6%;
+                top: 0;
+                height: 100%;
+                width: 1px;
+                background: #fff;
+                z-index:2;
+            }
+    }
+

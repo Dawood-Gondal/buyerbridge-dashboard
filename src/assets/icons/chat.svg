@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63.1 (92452) - https://sketch.com -->
+    <title>chat</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard" transform="translate(-251.000000, -121.000000)" fill="#8F9EA6">
+            <g id="chat" transform="translate(251.000000, 121.000000)">
+                <path d="M18,0 L2,0 C0.9,0 0.01,0.9 0.01,2 L0,20 L4,16 L18,16 C19.1,16 20,15.1 20,14 L20,2 C20,0.9 19.1,0 18,0 Z M6,12 L4,12 L4,10 L6,10 L6,12 Z M6,9 L4,9 L4,7 L6,7 L6,9 Z M6,6 L4,6 L4,4 L6,4 L6,6 Z M13,12 L8,12 L8,10 L13,10 L13,12 Z M16,9 L8,9 L8,7 L16,7 L16,9 Z M16,6 L8,6 L8,4 L16,4 L16,6 Z" id="Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

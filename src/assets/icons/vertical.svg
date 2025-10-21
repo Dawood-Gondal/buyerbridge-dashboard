@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="19px" viewBox="0 0 30 19" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>view preference/vert stacked</title>
+    <g id="ui-elements-master" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="view-preference/vert-stacked">
+            <path d="M6,0 L25,0 L25,7 C25,7.55228475 24.5522847,8 24,8 L7,8 C6.44771525,8 6,7.55228475 6,7 L6,0 L6,0 Z M7,11 L20.294481,11 C20.5169222,11 20.7330137,11.0741657 20.9085721,11.2107648 L24.6140911,14.0939688 C24.8575887,14.2834303 25,14.5746805 25,14.883204 L25,19 L25,19 L6,19 L6,12 C6,11.4477153 6.44771525,11 7,11 Z" id="Combined-Shape" fill="#8F9EA6"></path>
+            <polygon id="Shape" fill="#FFFFFF" transform="translate(15.500000, 3.041667) rotate(-270.000000) translate(-15.500000, -3.041667) " points="13.4583333 0.358333333 14.2308559 -0.458333333 17.5416667 3.04166667 14.2308559 6.54166667 13.4583333 5.725 15.9966216 3.04166667"></polygon>
+            <polygon fill="#FFFFFF" transform="translate(15.500000, 15.041667) rotate(-270.000000) translate(-15.500000, -15.041667) " points="13.4583333 12.3583333 14.2308559 11.5416667 17.5416667 15.0416667 14.2308559 18.5416667 13.4583333 17.725 15.9966216 15.0416667"></polygon>
+        </g>
+    </g>
+</svg>

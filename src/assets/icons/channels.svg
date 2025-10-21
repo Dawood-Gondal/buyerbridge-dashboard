@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="21px" height="20px" viewBox="0 0 21 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>infof</title>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icons-with-small-title-bottom" transform="translate(-41.500000, 0.000000)" fill="#8F9EA6">
+            <g id="Group" transform="translate(42.287879, 0.000000)">
+                <g transform="translate(0.000000, -0.485145)">
+                    <circle id="Oval-Copy" cx="10" cy="2.48514492" r="2"></circle>
+                    <circle id="Oval-Copy-4" cx="10" cy="18.4851449" r="2"></circle>
+                    <circle id="Oval-Copy-3" cx="18" cy="6.48514492" r="2"></circle>
+                    <circle id="Oval-Copy-5" cx="18" cy="14.4851449" r="2"></circle>
+                    <circle id="Oval-Copy-2" cx="2" cy="6.48514492" r="2"></circle>
+                    <polygon id="Line" fill-rule="nonzero" points="0.824162182 6.19309502 1.2920499 5.3093071 19.1758378 14.7771948 18.7079501 15.6609827"></polygon>
+                    <polygon id="Line-2" fill-rule="nonzero" points="10.5 1.48514492 10.5 19.4851449 9.5 19.4851449 9.5 1.48514492"></polygon>
+                    <polygon id="Line" fill-rule="nonzero" transform="translate(10.000000, 10.485145) rotate(-55.000000) translate(-10.000000, -10.485145) " points="0.824162182 6.19309502 1.2920499 5.3093071 19.1758378 14.7771948 18.7079501 15.6609827"></polygon>
+                    <circle id="Oval-Copy-6" cx="2" cy="14.4851449" r="2"></circle>
+                    <circle id="Oval" cx="10" cy="10.4851449" r="3"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

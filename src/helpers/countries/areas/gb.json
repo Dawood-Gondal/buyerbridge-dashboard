@@ -1,0 +1,378 @@
+[
+    {
+        "name": "Aberdeen City",
+        "abbreviation": null
+    },
+    {
+        "name": "Aberdeenshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Anglesey",
+        "abbreviation": null
+    },
+    {
+        "name": "Angus",
+        "abbreviation": null
+    },
+    {
+        "name": "Antrim",
+        "abbreviation": null
+    },
+    {
+        "name": "Argyll and Bute",
+        "abbreviation": null
+    },
+    {
+        "name": "Armagh",
+        "abbreviation": null
+    },
+    {
+        "name": "Bedfordshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Breconshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Buckinghamshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Caernarvonshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Cambridgeshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Cardiganshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Carmarthenshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Cheshire",
+        "abbreviation": null
+    },
+    {
+        "name": "City of Edinburgh",
+        "abbreviation": null
+    },
+    {
+        "name": "Clackmannanshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Cleveland",
+        "abbreviation": null
+    },
+    {
+        "name": "Cornwall",
+        "abbreviation": null
+    },
+    {
+        "name": "Cumbria",
+        "abbreviation": null
+    },
+    {
+        "name": "Denbighshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Derbyshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Derry and Londonderry",
+        "abbreviation": null
+    },
+    {
+        "name": "Devon",
+        "abbreviation": null
+    },
+    {
+        "name": "Dorset",
+        "abbreviation": null
+    },
+    {
+        "name": "Down",
+        "abbreviation": null
+    },
+    {
+        "name": "Dumfries and Galloway",
+        "abbreviation": null
+    },
+    {
+        "name": "Dundee City",
+        "abbreviation": null
+    },
+    {
+        "name": "Durham",
+        "abbreviation": null
+    },
+    {
+        "name": "East Ayrshire",
+        "abbreviation": null
+    },
+    {
+        "name": "East Dunbartonshire",
+        "abbreviation": null
+    },
+    {
+        "name": "East Lothian",
+        "abbreviation": null
+    },
+    {
+        "name": "East Renfrewshire",
+        "abbreviation": null
+    },
+    {
+        "name": "East Sussex",
+        "abbreviation": null
+    },
+    {
+        "name": "Eilean Siar",
+        "abbreviation": null
+    },
+    {
+        "name": "Essex",
+        "abbreviation": null
+    },
+    {
+        "name": "Falkirk",
+        "abbreviation": null
+    },
+    {
+        "name": "Fermanagh",
+        "abbreviation": null
+    },
+    {
+        "name": "Fife",
+        "abbreviation": null
+    },
+    {
+        "name": "Flintshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Glamorgan",
+        "abbreviation": null
+    },
+    {
+        "name": "Glasgow City",
+        "abbreviation": null
+    },
+    {
+        "name": "Gloucestershire",
+        "abbreviation": null
+    },
+    {
+        "name": "Greater London",
+        "abbreviation": null
+    },
+    {
+        "name": "Greater Manchester",
+        "abbreviation": null
+    },
+    {
+        "name": "Hampshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Hertfordshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Highland",
+        "abbreviation": null
+    },
+    {
+        "name": "Inverclyde",
+        "abbreviation": null
+    },
+    {
+        "name": "Kent",
+        "abbreviation": null
+    },
+    {
+        "name": "Lancashire",
+        "abbreviation": null
+    },
+    {
+        "name": "Leicestershire",
+        "abbreviation": null
+    },
+    {
+        "name": "Lincolnshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Merionethshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Merseyside",
+        "abbreviation": null
+    },
+    {
+        "name": "Midlothian",
+        "abbreviation": null
+    },
+    {
+        "name": "Monmouthshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Montgomeryshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Moray",
+        "abbreviation": null
+    },
+    {
+        "name": "Norfolk",
+        "abbreviation": null
+    },
+    {
+        "name": "North Ayrshire",
+        "abbreviation": null
+    },
+    {
+        "name": "North Lanarkshire",
+        "abbreviation": null
+    },
+    {
+        "name": "North Yorkshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Northamptonshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Northumberland",
+        "abbreviation": null
+    },
+    {
+        "name": "Nottinghamshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Orkney Islands",
+        "abbreviation": null
+    },
+    {
+        "name": "Oxfordshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Pembrokeshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Perth and Kinross",
+        "abbreviation": null
+    },
+    {
+        "name": "Radnorshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Renfrewshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Scottish Borders",
+        "abbreviation": null
+    },
+    {
+        "name": "Shetland Islands",
+        "abbreviation": null
+    },
+    {
+        "name": "Shropshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Somerset",
+        "abbreviation": null
+    },
+    {
+        "name": "South Ayrshire",
+        "abbreviation": null
+    },
+    {
+        "name": "South Lanarkshire",
+        "abbreviation": null
+    },
+    {
+        "name": "South Yorkshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Staffordshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Stirling",
+        "abbreviation": null
+    },
+    {
+        "name": "Suffolk",
+        "abbreviation": null
+    },
+    {
+        "name": "Surrey",
+        "abbreviation": null
+    },
+    {
+        "name": "Tyne and Wear",
+        "abbreviation": null
+    },
+    {
+        "name": "Tyrone",
+        "abbreviation": null
+    },
+    {
+        "name": "Warwickshire",
+        "abbreviation": null
+    },
+    {
+        "name": "West Berkshire",
+        "abbreviation": null
+    },
+    {
+        "name": "West Dunbartonshire",
+        "abbreviation": null
+    },
+    {
+        "name": "West Lothian",
+        "abbreviation": null
+    },
+    {
+        "name": "West Midlands",
+        "abbreviation": null
+    },
+    {
+        "name": "West Sussex",
+        "abbreviation": null
+    },
+    {
+        "name": "West Yorkshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Wiltshire",
+        "abbreviation": null
+    },
+    {
+        "name": "Worcestershire",
+        "abbreviation": null
+    }
+]

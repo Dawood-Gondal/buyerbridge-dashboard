@@ -1,0 +1,207 @@
+.bg-grey-container{
+    background: $bg-light-container;
+    .stats-avg{
+        background: $gray-lightshade!important;
+    }
+}
+.beta-tag{
+    position: absolute;
+    padding: 10px;
+    color: $gray-text;
+}
+
+.lead-flow-container{
+    background: url(/img/lead-flow.png) no-repeat;
+    height: 400px;
+    width: 100%;
+    background-size: contain;
+    position: relative;
+    background-position: center;
+    text-align: center;
+    .impressions, .leads, .eng-rate, .inquiries, .conv-rate{
+        color: $white;
+        position: relative;
+        h2{
+            font-size: 40px;
+            line-height: 32px;
+        }
+        h5{
+            font-size: 23px;
+            line-height: 18px;
+        }
+    }
+    .impressions{
+        top: 61px;
+    }
+    .eng-rate{
+        top: 91px;
+    }
+    .inquiries{
+        top: 107px;
+    }
+    .conv-rate{
+        top: 134px
+    }
+    .leads{
+        top:148px;
+    }
+}
+.fb-ads-overall{
+    .title-block{
+        font-size: 15px;
+        margin-left:0px;
+    }
+    .total-leads{
+        h2{
+            font-size: 45px;
+            line-height: 45px;
+        }
+    }
+}
+.lead-flowAds-container{
+    margin: 0 20px;
+    width: 876px;
+    min-width: 876px;
+    background: url(/img/funnel-long.svg) no-repeat;
+    height: 400px;
+    /* width: 100%; */
+    background-size: contain;
+    position: relative;
+    background-position: center;
+    text-align: center;
+    .left-sec{
+        position: relative;
+        left: 88px;
+    }
+    .right-sec{
+        position: relative;
+        left: 110px;;
+    }
+    .prospects, .uniq-ctr, .shoppers, .conv-rate, .leads, .spend, .cost, .cost-lead{
+        color: $white;
+        position: relative;
+        h2{
+            font-size: 40px;
+            line-height: 32px;
+        }
+        h5{
+            font-size: 23px;
+            line-height: 18px;
+        }
+        small{
+            font-size: 13px;
+        }
+    }
+    .prospects{
+        top: 20px;
+    }
+    .uniq-ctr{
+        top: 43px;
+    }
+    .shoppers{
+        top: 66px;
+    }
+    .conv-rate{
+        top: 93px;
+    }
+    .leads{
+        top: 122px;
+    }
+    .right-section{
+        position: relative;
+        span{
+            font-size: 11px;
+        }
+        h2{
+            font-size: 21px;
+        }
+        .spend{
+            top: 27px;
+            right: 29px;
+
+            /* @media (min-width: 600px) and (max-width: 650px){
+                right:-39px;
+            }
+
+            @media (min-width: 650px) and (max-width: 710px){
+                right:-49px;
+            }
+
+            @media (min-width: 710px) and (max-width: 830px){
+                right:-35px;
+            }
+
+            @media (min-width: 930px) and (max-width: 958px){
+                right:16px;
+            }
+
+            @media (min-width: 959px) and (max-width: 1400px){
+                right:-22px;
+            } */
+        }
+        .cost{
+            top: 110px;
+            right: 115px;
+
+            /* @media (min-width: 600px) and (max-width: 650px){
+                right:15px;
+            }
+
+            @media (min-width: 650px) and (max-width: 710px){
+                right:9px;
+            }
+
+            @media (min-width: 710px) and (max-width: 830px){
+                right:30px;
+            }
+
+            @media (min-width: 930px) and (max-width: 958px){
+                right:63px;
+            }
+
+            @media (min-width: 959px) and (max-width: 1300px){
+                right:13px;
+            }
+
+            @media (min-width: 1301px) and (max-width: 1500px){
+                right:30px;
+            } */
+        }
+        .cost-lead{
+            top: 190px;
+            right: 206px;
+            
+            /* @media (min-width: 600px) and (max-width: 650px){
+                right:65px;
+            }
+
+            @media (min-width: 650px) and (max-width: 830px){
+                right: 89px;
+            }
+
+            @media (min-width: 959px) and (max-width: 1300px){
+                right:53px;
+            }
+
+            @media (min-width: 1301px) and (max-width: 1500px){
+                right:70px;
+            } */
+        }
+    }
+
+}
+/* .purchase-window{
+    text-align: center;
+    span{
+        position: absolute;
+        margin-top: -30px;
+        margin-left: -21px;
+    }
+    h2{
+        font-size: 28px;
+        line-height: 34px;
+    }
+} */
+
+
+

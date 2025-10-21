@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="19px" viewBox="0 0 30 19" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>view preference/hort stacked</title>
+    <g id="ui-elements-master" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="view-preference/hort-stacked">
+            <path d="M3.90798505e-14,4 L17,4 C17.5522847,4 18,4.44771525 18,5 L18,10.564017 C18,10.805706 17.9124683,11.0392171 17.7535973,11.2213533 L14.7565106,14.6573363 C14.5666036,14.8750536 14.2918172,15 14.0029133,15 L3.93018951e-14,15 C-0.55228475,15 -1,14.5522847 -1,14 L-1,5 C-1,4.44771525 -0.55228475,4 3.90798505e-14,4 Z" id="Combined-Shape" fill="#8F9EA6" transform="translate(8.500000, 9.500000) rotate(-90.000000) translate(-8.500000, -9.500000) "></path>
+            <path d="M14,4 L31,4 C31.5522847,4 32,4.44771525 32,5 L32,10.564017 C32,10.805706 31.9124683,11.0392171 31.7535973,11.2213533 L28.7565106,14.6573363 C28.5666036,14.8750536 28.2918172,15 28.0029133,15 L14,15 C13.4477153,15 13,14.5522847 13,14 L13,5 C13,4.44771525 13.4477153,4 14,4 Z" id="Combined-Shape-Copy" fill="#8F9EA6" transform="translate(22.500000, 9.500000) rotate(-90.000000) translate(-22.500000, -9.500000) "></path>
+            <polygon id="Shape-Copy-2" fill="#FFFFFF" transform="translate(23.500000, 9.041667) rotate(-360.000000) translate(-23.500000, -9.041667) " points="21.4583333 6.35833333 22.2308559 5.54166667 25.5416667 9.04166667 22.2308559 12.5416667 21.4583333 11.725 23.9966216 9.04166667"></polygon>
+            <polygon id="Shape-Copy-3" fill="#FFFFFF" transform="translate(9.500000, 9.041667) rotate(-360.000000) translate(-9.500000, -9.041667) " points="7.45833333 6.35833333 8.23085586 5.54166667 11.5416667 9.04166667 8.23085586 12.5416667 7.45833333 11.725 9.99662162 9.04166667"></polygon>
+        </g>
+    </g>
+</svg>

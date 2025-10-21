@@ -1,0 +1,22 @@
+{
+    "name": "Untitled Report",
+    "pages": [
+        {
+            "title": "Cover Page",
+            "preconfigured": true,
+            "meta": {
+                "branded": false,
+                "layout": "FrontCover",
+                "background": "connecting-nodes",
+                "required_feature": null
+            },
+            "slots": [
+                {"name": "title", "type": "text", "value": ""},
+                {"name": "account", "type": "text", "eval": "dealer.name"},
+                {"name": "date-range", "type": "text", "eval": "dateRangeFormatted"},
+                {"name": "logo","type": "image", "eval": "brand.logo"}
+            ]
+
+        }
+    ]
+}

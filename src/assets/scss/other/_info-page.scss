@@ -1,0 +1,245 @@
+.info-page {
+    color: #8f9ea6;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    .ttl {
+        color: #00a2ea;
+        font-size: 18px;
+        font-weight: 400;
+        display: block;
+    }
+    .brn-wrap {
+        &.center {
+            text-align: center;
+            .v-btn {
+                min-width: 116px;
+            }
+        }
+        .v-btn {
+            min-width: 156px;
+            font-size: 20px;
+            font-weight: 600;
+            text-transform: none;
+            &.white {
+                color: #00a2ea;
+                border: 1px solid #00a2ea !important;
+            }
+        }
+        .v-btn:not(.v-btn--depressed):not(.v-btn--flat) {
+            box-shadow: none;
+        }
+    }
+    .ttl-center {
+        color: #8f9ea6;
+        font-size: 22px;
+        font-weight: 400;
+        text-align: center;
+        display: block;
+        margin: 0 0 25px;
+    }
+    .custom-select {
+        margin: 0 0 30px;
+        .v-input__slot {
+            padding-left: 0;
+            padding-right: 0;
+        }
+        .v-select .v-input__slot {
+            border-top: 0;
+            border-right: 0;
+            border-left: 0;
+            border: 0;
+        }
+        .v-icon {
+            font-size: 24px;
+        }
+        .v-icon:before,
+        .v-icon:after {
+            display: none;
+        }
+        .v-text-field .v-label {
+            color: $gray-light;
+            font-size: 16px;
+            text-transform: none;
+            margin: 0 0 5px;
+        }
+    }
+    .radio-group {
+        .v-input--radio-group__input {
+            justify-content: space-between;
+        }
+    }
+    .wrap-text {
+        text-align: center;
+    }
+    .add-link {
+        text-decoration: none;
+        color: #8f9ea6;
+        font-size: 18px;
+        font-weight: 600;
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+    .ttl-small {
+        color: #8f9ea6;
+        font-size: 18px;
+        font-weight: 400;
+        display: block;
+        margin: 0 0 15px;
+    }
+    .ttl-info {
+        color: #c7ced2;
+        display: block;
+        margin: 0 0 10px;
+        font-size: 17px;
+        font-weight: 400;
+    }
+    .txt {
+        color: #8f9ea6;
+        font-size: 17px;
+        font-weight: 400;
+        a {
+            color: #8f9ea6;
+            text-decoration: none;
+            &:hover {
+                opacity: 0.8;
+            }
+        }
+    }
+    .ttl-cat {
+        font-size: 18px;
+        display: block;
+        font-weight: 400;
+        color: #00a2ea;
+        position: relative;
+        padding-right: 20px;
+        .ico {
+            text-decoration: none;
+            position: absolute;
+            top: 0;
+            right: 0;
+            &:hover {
+                opacity: 0.8;
+            }
+        }
+    }
+    .frame-box {
+        position: relative;
+        &.v-card {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .v-text-field {
+            padding-top: 0;
+            margin-top: 0;
+        }
+        .v-input {
+            max-width: 266px;
+        }
+    }
+    .more-link {
+        position: absolute;
+        right: 40px;
+        bottom: 20px;
+    }
+    .info-item {
+        padding: 0 15px;
+        .ico {
+            position: absolute;
+            top: 0;
+            text-decoration: none;
+            right: 0;
+            &:hover {
+                opacity: 0.8;
+            }
+        }
+    }
+    .v-toolbar__content {
+        padding: 0;
+    }
+    .dealers-onboarding-checkbox .v-input--selection-controls__input:before {
+        background: #eee;
+    }
+    .contact-item {
+        display: flex;
+        margin: 0 0 25px;
+        .v-avatar {
+            margin-right: 20px;
+        }
+        .ct-wrap {
+            width: 80%;
+        }
+        .name {
+            color: #c7ced2;
+            font-size: 14px;
+            font-weight: 400;
+            padding-top: 3px;
+            display: block;
+        }
+        .mail {
+            color: #8f9ea6;
+            font-size: 14px;
+            font-weight: 400;
+            a {
+                color: #8f9ea6;
+            }
+        }
+    }
+}
+
+.custom-radio {
+    .v-icon,
+    .theme--light .v-icon,
+    .theme--light.v-icon {
+        color: #8f9ea6;
+        .theme--light & {
+            color: #8f9ea6;
+        }
+    }
+    .v-input--selection-controls.v-input .v-label {
+        color: #8f9ea6;
+        font-size: 18px;
+        font-weight: 600;
+    }
+    .theme--light .v-label,
+    .theme--light.v-label .v-label {
+        color: #8f9ea6;
+        .theme--light & {
+            color: #8f9ea6;
+        }
+    }
+}
+
+.popup-info {
+    color: #8f9ea6;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    font-size: 17px;
+    text-align: center;
+    .ttl {
+        color: #8f9ea6;
+        display: block;
+        font-size: 22px;
+        font-weight: 400;
+        margin: 0 0 50px;
+    }
+    p {
+        margin: 0 0 15px;
+    }
+    .brn-wrap {
+        .v-btn {
+            min-width: 10px;
+            padding-right: 18px;
+            padding-left: 18px;
+            font-size: 20px;
+            font-weight: 600;
+            text-transform: none;
+            &.white {
+                color: #00a2ea;
+                border: 1px solid #00a2ea !important;
+            }
+        }
+        .v-btn:not(.v-btn--depressed):not(.v-btn--flat) {
+            box-shadow: none;
+        }
+    }
+}

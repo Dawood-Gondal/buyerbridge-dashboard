@@ -1,0 +1,795 @@
+/// Font-size px to rem calc
+/// @example scss - Usage
+/// selector {
+///    @include rem-font-size(16px);
+/// }
+
+@mixin rem-font-size($pxSize) {
+  font-size: $pxSize;
+  font-size: ($pxSize / 10px) + rem;
+}
+.wrap-content {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1) !important;
+  background: #fff !important;
+  color: #8f9ea6 !important;
+  overflow: auto;
+}
+
+.fill-height {
+  height: 100%;
+}
+
+.v-navigation-drawer[data-booted="true"] {
+  z-index: 5;
+}
+
+.v-toolbar.v-toolbar--fixed {
+  z-index: 6;
+}
+
+.dealers-onboarding-checkbox .v-input--selection-controls.v-input .v-label {
+  &:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 100%;
+    width: 25px;
+    background: #fff;
+    opacity: 0;
+  }
+}
+
+.dealers-onboarding-checkbox .v-input--selection-controls__input:after {
+  content: '';
+  border-width: 0 0 3px 3px;
+  border-style: solid;
+  border-color: #fff;
+  height: 7px;
+  width: 12px;
+  font-size: 0;
+  transform: translate(-50%, -55%) rotate(-44deg) !important;
+}
+
+.dealers-onboarding-cards .collapse__content {
+  border: none;
+  border-top: 1px solid #c7ced2;
+  box-shadow: none;
+}
+.dealers-onboarding-cards {
+  >.v-card {
+    box-shadow: none;
+  }
+}
+
+.top-search-box {
+  background: #eee;
+  position: relative;
+  z-index: 1;
+  &:after {
+    content: '';
+    background: #eee;
+    top: -24px;
+    bottom: 0;
+    left: -24px;
+    position: absolute;
+    z-index: -1;
+    right: -24px;
+  }
+  .ttl {
+    text-transform: uppercase;
+    font-size: 12px;
+    color: #8f9ea6;
+    display: block;
+    font-weight: 400;
+  }
+  .wrap {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  .col {
+    width: 40%;
+    padding-right: 20%;
+  }
+  .v-text-field {
+    padding-top: 0;
+  }
+  .v-select.v-text-field .v-input__slot:before {
+    display: none;
+  }
+  .v-select .v-input__slot {
+    border-radius: 4px;
+    background: #fff;
+    border: 1px solid rgba(143, 158, 166, 0.5)
+  }
+  .v-input__slot {
+    padding: 5px 10px;
+  }
+  .v-select__slot .v-icon {
+    margin-top: 4px;
+    position: relative;
+    &:before {
+      content:'';
+      position: absolute;
+      border-color: transparent transparent rgba(0,0,0,0.54) transparent;
+      border-style: solid;
+      border-width: 0 5px 5px 5px;
+      height: 0;
+      width: 0;
+      right: 7px;
+      top: 3px;
+    }
+    &.grey--text {
+      &:before {
+         border-color: transparent transparent #e0e0e0 transparent;
+      }
+    }
+  }
+  .v-select.v-select--is-menu-active .v-input__icon--append .v-icon {
+    transform: none;
+  }
+}
+
+.comment-block {
+  box-shadow: none;
+  &.v-card {
+    box-shadow: none;
+    background: none !important;
+    .theme--light & {
+      color: #8f9ea6;
+      background: #f9f9f9;
+    }
+  }
+  .download {
+    display: inline-block;
+    font-size: 9px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #8f9ea6;
+  }
+  .download svg {
+    display: block;
+    margin: 0 auto 3px;
+  }
+  .down-wrap {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+.comment-form {
+  &.v-form {
+    border: 1px solid #ccc;
+  }
+  .v-text-field .v-label {
+    color: #ccc;
+  }
+  .theme--light.v-input:not(.v-input--is-disabled) textarea {
+    color: #000;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  .v-text-field {
+    padding-top: 0;
+    margin-top: 0;
+  }
+  .wrap-btn {
+    background: #f9f9f9;
+    border-top: 1px solid #c7ced2;
+    display: flex;
+    justify-content: flex-end;
+    .v-btn {
+      text-transform: none;
+      font-size: 20px;
+      font-weight: 600;
+    }
+  }
+
+  .v-select__selections input,
+  textarea {
+    background: #fff;
+    color: #8F9EA6 !important;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+
+  }
+  .v-label {
+    .theme--light & {
+      position: absolute;
+      top: auto;
+      bottom: 100%;
+      transform: none;
+      text-transform: uppercase;
+      color: #8f9ea6;
+      font-size: 12px;
+    }
+  }
+  .v-text-field__details {
+    display: none;
+  }
+  .v-input__slot {
+    margin: 0;
+  }
+  textarea {
+    height: 170px;
+    min-height: 170px;
+    max-height: 250px;
+  }
+}
+
+.comment-box {
+  color: #8f9ea6;
+  font-size: 14px;
+  .ttl-time {
+    padding: 0 0 0 10px;
+    display: inline-block;
+    width: 65px;
+    font-weight: 400;
+  }
+  .text-box {
+    border-radius: 5px;
+    background: #fff;
+    position: relative;
+    &:before {
+      content:'';
+      position: absolute;
+      border-color: transparent transparent #fff transparent ;
+      border-style: solid;
+      border-radius: 10px;
+      border-width: 0 50px 40px 50px;
+      height: 0;
+      left: -20px;
+      bottom: 0;
+      width: 0;
+    }
+    p {
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+  >.flex {
+    &:first-child {
+      display: flex;
+      justify-content: flex-end;
+      align-items: flex-end;
+    }
+    &:last-child {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+  }
+  .v-avatar {
+    margin: 0 20px 0 0;
+  }
+  &.reverse>.flex {
+    &:first-child {
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-end;
+    }
+    &:last-child {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .v-avatar {
+      margin: 0 0 0 20px;
+    }
+    .ttl-time {
+      padding: 0 10px 0 0;
+    }
+    .text-box {
+      &:before {
+        left: auto;
+        right: -20px;
+      }
+    }
+  }
+  &.add-block {
+    position: relative;
+    .col-status {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 32px;
+      height: 100%;
+      float: left;
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      .v-icon {
+        display: none;
+        &.active-done {
+          display: block;
+        }
+      }
+      &.v-card {
+        border-radius: 5px 0 0 5px;
+      }
+    }
+    .text-box {
+      padding: 16px 25px 15px 38px;
+      flex-direction: column;
+      justify-content: space-between;
+      align-content: stretch;
+      align-items: stretch;
+    }
+    &.v-card__text {
+      padding: 19px 29px;
+    }
+    .ttl {
+      font-size: 17px;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+    .text-wrap {
+      padding: 0 5px;
+      margin-bottom: 25px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    p {
+      margin: 0 0 15px 10px;
+    }
+  }
+  .status-list {
+  float: right;
+  display: flex;
+  align-items: center;
+  li {
+    padding: 5px 25px 5px;
+    vertical-align: top;
+    position: relative;
+    &:after {
+    content: '';
+    border-left: 1px solid #8f9ea6;
+    height: 30px;
+    right: 0;
+    top: 50%;
+    position: absolute;
+    margin-top: -15px;
+    }
+    &:last-child {
+    padding-right: 0;
+    &:after {
+      display: none;
+    }
+    }
+  }
+  .v-icon {
+    margin: 0 5px 0 0;
+  }
+  a {
+    color: #8f9ea6;
+    &:hover {
+    text-shadow: none;
+    }
+  }
+  .dealers-onboarding-checkbox .v-label {
+    margin-right: 0;
+    margin-top: 0;
+  }
+  .v-input--selection-controls {
+    margin: 0;
+  }
+  .v-input--selection-controls .v-input__slot {
+    margin: 0;
+  }
+  .v-messages {
+    display: none;
+  }
+  }
+  .bottom-box {
+    overflow: hidden;
+  }
+}
+
+.popup-update {
+  padding-bottom: 30px;
+  background: #fff;
+  &.v-card {
+    .theme--light & {
+      background: #fff;
+    }
+  }
+  .headline {
+    font-weight: 600;
+    font-size: 21px;
+    color: #8f9ea6;
+    text-align: center;
+    margin: 0 0 15px;
+  }
+  .v-card__title {
+    padding-bottom: 0;
+    display: block;
+    text-align: center;
+  }
+  > .v-card__text {
+   padding: 0 56px;
+  }
+  .v-input--selection-controls {
+    margin-top: 0;
+  }
+  .v-input--selection-controls.v-input .v-label {
+    font-size: 14px;
+  }
+  .dealers-onboarding-checkbox .v-input--selection-controls__input:before {
+    border: 1px solid #c7ced2;
+  }
+  .v-text-field .v-label,
+  .v-text-field .v-label--active {
+    color: #8f9ea6;
+    font-size: 12px;
+    text-transform: uppercase;
+    transform: none;
+    top: auto;
+    bottom: 100%;
+  }
+  .v-select__slot {
+    border-radius: 4px;
+    border: 1px solid rgba(143, 158, 166, 0.5);
+    background-color: #ffffff;
+    .theme--light.v-icon {
+        color: rgba(0,0,0,0.54);
+    }
+    .v-icon {
+      margin-top: 4px;
+      position: relative;
+      .theme--light & {
+        color: rgba(0,0,0,0.54);
+      }
+      &:before {
+        content:'';
+        position: absolute;
+        border-color: transparent transparent rgba(0,0,0,0.54) transparent;
+        border-style: solid;
+        border-width: 0 5px 5px 5px;
+        height: 0;
+        width: 0;
+        top: 3px;
+        right: 7px;
+      }
+      &.primary--text {
+        &:before {
+           border-color: transparent transparent #51c1f7 transparent;
+        }
+      }
+    }
+  }
+  .v-select.v-select--is-menu-active .v-input__icon--append .v-icon {
+    transform: none;
+  }
+  .v-text-field > .v-input__control > .v-input__slot::before {
+    display: none;
+  }
+  textarea {
+    height: 170px;
+    min-height: 170px;
+    max-height: 250px;
+    padding: 5px;
+    border: 1px solid #c7ced2;
+  }
+
+  .theme--light .v-input:not(.v-input--is-disabled) input,
+  .theme--light .v-input:not(.v-input--is-disabled) textarea,
+  .theme--light .v-input:not(.v-input--is-disabled) textarea ,
+  .theme--light.v-input:not(.v-input--is-disabled) input,
+  .theme--light.v-input:not(.v-input--is-disabled) textarea,
+  .theme--light.v-input:not(.v-input--is-disabled) textarea {
+    color: #8F9EA6 !important;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+
+  .v-textarea textarea{
+    color: #8F9EA6 !important;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+  .v-input.v-textarea.v-text-fiel {
+    margin: 0 0 40px;
+  }
+  .v-btn {
+    text-transform: none;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .wrap-btn {
+    text-align: center;
+  }
+  .v-card__actions {
+    padding-top: 0;
+    display: block;
+    text-align: center;
+  }
+  .v-btn.close {
+    width: auto;
+    padding: 0;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    min-width: 1px;
+    height: auto;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .theme--light.v-btn:not(.v-btn--icon):not(.v-btn--flat) {
+    background: none;
+  }
+  .v-btn:not(.v-btn--depressed):not(.v-btn--flat) {
+    box-shadow: none;
+  }
+  .theme--light .v-btn:not(.v-btn--icon):not(.v-btn--flat),
+  .theme--light.v-btn:not(.v-btn--icon):not(.v-btn--flat) {
+    background: none;
+    &:hover{
+      background: #212121;
+    }
+  }
+  .theme--light .v-input:not(.v-input--is-disabled) textarea,
+  .theme--light.v-input:not(.v-input--is-disabled) textarea,
+  .theme--light.v-select .v-select__selections {
+    color: #000;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+
+.panel-onboard, .notification-popup {
+  position: relative;
+  padding-right: 40px;
+  border-radius: 0;
+  .title-buttons{
+    max-height: 15px;
+    .v-badge__badge {
+      cursor: pointer;
+      a{
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  }
+  .status-block {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 3;
+    border-radius: 0;
+    left: -40px;
+    width: 100%;
+    margin-left: 100%;
+    overflow: hidden;
+    background-color: #8f9ea6;
+    color: #fff;
+    &.v-card,
+    &.theme--light.v-card {
+      background-color: #8f9ea6;
+    }
+      .open-close-status {
+        top: 5px;
+        right: 20px;
+        left: auto;
+        bottom: auto;
+        text-decoration: none;
+        .v-icon {
+          display: block;
+        }
+      }
+  }
+  .col-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 100%;
+    text-decoration: none;
+    float: left;
+    &.v-card {
+      border-radius: 0;
+    }
+  }
+  .open-close-status {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: background 0.3s ease;
+    .v-icon {
+      display: none;
+    }
+    &:hover {
+      background: rgba(#000, 0.1);
+    }
+  }
+
+  .popup-status {
+    color: #fff;
+    width: 95%;
+    overflow: hidden;
+    position: relative;
+    //display: none;
+    //min-width: 75vw;
+
+    font-size: 16px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: stretch;
+    align-items: stretch;
+    &.v-card__text {
+      padding: 19px 29px;
+    }
+    .ttl {
+      font-size: 17px;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+    .text-wrap {
+      padding: 0 5px;
+      flex: 1 1 auto;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      &.info-list {
+        padding-top: 10px;
+      }
+    }
+    p {
+      margin: 0 0 15px 10px;
+    }
+  }
+  .info-list {
+    float: left;
+    opacity: 0.55;
+    li {
+      float: left;
+      margin: 0 25px 0 0;
+    }
+  }
+  .status-list {
+    float: right;
+    display: flex;
+    align-items: center;
+    li {
+      padding: 5px 25px 5px;
+      vertical-align: top;
+      position: relative;
+      &:after {
+        content: '';
+        border-left: 1px solid #fff;
+        height: 30px;
+        right: 0;
+        top: 50%;
+        position: absolute;
+        margin-top: -15px;
+      }
+      &:last-child {
+        padding-right: 0;
+        &:after {
+          display: none;
+        }
+      }
+    }
+    .v-icon {
+      margin: 0 5px 0 0;
+    }
+    a {
+      color: #fff;
+      &:hover {
+        text-shadow: none;
+      }
+    }
+    .dealers-onboarding-checkbox .v-label {
+      color: #fff;
+      margin-right: 0;
+      margin-top: 0;
+    }
+    .v-input--selection-controls {
+      margin: 0;
+    }
+    .v-input--selection-controls .v-input__slot {
+      margin: 0;
+    }
+    .v-messages {
+      display: none;
+    }
+  }
+  .bottom-box {
+    overflow: hidden;
+  }
+}
+
+.comment-status-box {
+  .ttl-time {
+    padding: 0 0 0 10px;
+    display: inline-block;
+    width: 65px;
+    font-weight: 400;
+  }
+  .wrap-txt {
+    border-radius: 5px;
+    background: #fff;
+    font-size: 14px;
+    position: relative;
+  &:before {
+    content:'';
+    position: absolute;
+    border-color: transparent transparent #fff transparent;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 0 50px 40px 50px;
+    height: 0;
+    right: -20px;
+    bottom: 0;
+    width: 0;
+  }
+  p {
+    margin: 0 0 10px;
+    &:last-child {
+    margin: 0;
+    }
+  }
+  }
+  .line-status {
+    position: absolute;
+    border-radius: 5px 0 0 5px;
+    top: 0;
+    left: 0;
+    width: 13px;
+    bottom: 0;
+  }
+}
+
+.comment-item {
+  .ttl-time {
+    display: block;
+    margin: 0 0 0 auto;
+  }
+  .layout {
+    .flex {
+      display: flex;
+      justify-content: flex-end;
+      align-items: flex-end;
+    }
+  }
+}
+
+.v-select__selections,
+.v-select__selection--comma,
+.theme--light .v-select__selections,
+.theme--light.v-select__selections{
+  color: #8F9EA6 !important;
+
+  padding-left: 5px !important;
+  padding-right: 5px !important;
+}
+
+#app .theme--light{
+  .popup-update.v-card .v-btn{
+    background: #fff;
+  }
+}
+.custom-select .v-text-field .v-label{
+    color: rgba(143, 158, 166,1) !important;
+    margin-bottom:7px;
+}
+.dashboard-box .top-panel .v-text-field input{
+
+    @include placeholder{
+      color: rgba(143, 158, 166,1) !important;
+    }
+}

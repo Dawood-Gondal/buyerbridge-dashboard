@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>check-circle</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icons" transform="translate(-18.000000, -121.000000)" fill="#8F9EA6" fill-rule="nonzero">
+            <path d="M28,121 C33.5228475,121 38,125.477153 38,131 C38,136.522847 33.5228475,141 28,141 C22.4771525,141 18,136.522847 18,131 C18,125.477153 22.4771525,121 28,121 Z M32.0843516,126 L26.5469184,131.537433 L23.9812834,128.971925 L22,130.953209 L26.5469184,135.5 L34.065635,127.981283 L32.0843516,126 Z" id="check-circle"></path>
+        </g>
+    </g>
+</svg>

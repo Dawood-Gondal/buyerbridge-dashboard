@@ -1,0 +1,22 @@
+name: Testing Reset
+on:
+  #schedule:
+  #  - cron: 0 8 * * 0
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+jobs:
+  reset:
+    runs-on: ubuntu-latest
+    steps:
+
+      - uses: actions/checkout@v2
+
+      - name: Delete test branch
+        run: git push origin --delete test
+
+      - name: Create test from current branch
+        run: |
+          git checkout -b test
+          git push origin test

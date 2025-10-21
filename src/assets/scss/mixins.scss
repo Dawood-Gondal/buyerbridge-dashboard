@@ -1,0 +1,39 @@
+// Author - Archit Soni
+// All the mixins will go here.
+
+// Extend Properties
+%white-box-shadow {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background: $white;
+    color: $gray;
+}
+
+// Mixins
+@mixin border-radius($radius) {
+    -webkit-border-radius: $radius;
+    border-radius: $radius;
+    background-clip: padding-box;
+    /*stops bgcolor from leaking outside the border: */
+    -moz-border-radius: $radius;
+    -ms-border-radius: $radius;
+    -o-border-radius: $radius;
+}
+
+@mixin placeholder {
+    &::-webkit-input-placeholder {
+        @content;
+    }
+    &::-moz-placeholder {
+        opacity: 1;
+        @content;
+    }
+    &:-moz-placeholder {
+        @content;
+    }
+    &:-ms-input-placeholder {
+        @content;
+    }
+    &.placeholder {
+        @content;
+    }
+}

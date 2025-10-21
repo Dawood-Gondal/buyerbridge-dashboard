@@ -1,0 +1,22 @@
+name: Daily Staging Reset
+on:
+  #schedule:
+  #  - cron: 0 8 * * *
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+jobs:
+  reset:
+    runs-on: ubuntu-latest
+    steps:
+
+      - uses: actions/checkout@v2
+
+      - name: Delete stage branch
+        run: git push origin --delete stage
+
+      - name: Create stage from current branch
+        run: |
+          git checkout -b stage
+          git push origin stage

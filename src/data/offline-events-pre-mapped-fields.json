@@ -1,0 +1,46 @@
+{
+    "eLeads": {
+        "Name": "full_name",
+        "City": "city",
+        "Address": "street",
+        "State": "state",
+        "Zip Code": "postal_code",
+        "Work Phone": "phone_3",
+        "Cell Phone": "phone_2",
+        "Home Phone": "phone",
+        "Email Address": "email",
+        "Date Sold": "date",
+        "VIN": "vin"
+    },
+    "VinSolutions": {
+        "SoldDate": "date",
+        "FirstName": "first_name",
+        "LastName": "last_name",
+        "Address": "street",
+        "City": "city",
+        "State": "state",
+        "PostalCode": "postal_code",
+        "EvePhone": "phone_3",
+        "CellPhone": "phone_2",
+        "DayPhone": "phone",
+        "Email": "email",
+        "EmailAlt": "email_2",
+        "SellingPrice": "value",
+        "VehicleVIN": "vin"
+    },
+    "DealerSocket": {
+        "Address 1": "street",
+        "First Name": "first_name",
+        "Last Name": "last_name",
+        "City": "city",
+        "State": "state",
+        "Postal Code": "postal_code",
+        "Work Number": "phone_3",
+        "Mobile Number": "phone_2",
+        "Phone/Main Number": "phone",
+        "Email Address": "email",
+        "Birthdate": "date_of_birth",
+        "Purchase Date": "date",
+        "VIN Number": "vin"
+    }
+}

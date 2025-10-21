@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="41px" height="40px" viewBox="0 0 41 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>light-bulb-icon</title>
+    <g id="SMPLAUPRO---Simple-Launch-Profiles" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="Existing-New-Campaign-Fork-" transform="translate(-2262.000000, -1568.000000)" stroke="#909FA7" stroke-width="2">
+            <g id="Group-3" transform="translate(1753.000000, 1080.500000)">
+                <g id="Group-6" transform="translate(397.000000, 472.000000)">
+                    <path d="M128.794397,48 L128.794397,46.4166667 C128.794397,44.9869167 127.497749,43.668 126.495648,42.65625 C124.982891,41.1299167 124,39.2425833 124,36.9166667 C124,32.5450833 127.582591,29 132.0008,29 C136.41901,29 140,32.5450833 140,36.9166667 C140,39.2425833 139.017109,41.1299167 137.505953,42.65625 C136.502251,43.668 135.197599,44.9869167 135.197599,46.4166667 L135.197599,48 L135,48 L135,52.5 L133.5,54 L130.5,54 L129,52.5 L129,48 L128.794397,48 Z M132,22 L132,16 M125,24 L122,19 M120,29 L115,26 M118,37 L112,37 M120,44 L115,47 M145,44 L150,47 M147,37 L153,37 M145,29 L150,26 M140,24 L143,19" id="light-bulb-icon"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

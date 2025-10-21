@@ -1,0 +1,106 @@
+[
+    {
+        "name": "Carlow",
+        "abbreviation": "CW"
+    },
+    {
+        "name": "Cavan",
+        "abbreviation": "CN"
+    },
+    {
+        "name": "Clare",
+        "abbreviation": "CE"
+    },
+    {
+        "name": "Cork",
+        "abbreviation": "CO"
+    },
+    {
+        "name": "Donegal",
+        "abbreviation": "DL"
+    },
+    {
+        "name": "Dublin",
+        "abbreviation": "D"
+    },
+    {
+        "name": "Galway",
+        "abbreviation": "G"
+    },
+    {
+        "name": "Kerry",
+        "abbreviation": "KY"
+    },
+    {
+        "name": "Kildare",
+        "abbreviation": "KE"
+    },
+    {
+        "name": "Kilkenny",
+        "abbreviation": "KK"
+    },
+    {
+        "name": "Laois",
+        "abbreviation": "LS"
+    },
+    {
+        "name": "Leitrim",
+        "abbreviation": "LM"
+    },
+    {
+        "name": "Limerick",
+        "abbreviation": "LK"
+    },
+    {
+        "name": "Longford",
+        "abbreviation": "LD"
+    },
+    {
+        "name": "Louth",
+        "abbreviation": "LH"
+    },
+    {
+        "name": "Mayo",
+        "abbreviation": "MO"
+    },
+    {
+        "name": "Meath",
+        "abbreviation": "MH"
+    },
+    {
+        "name": "Monaghan",
+        "abbreviation": "MN"
+    },
+    {
+        "name": "Offaly",
+        "abbreviation": "OY"
+    },
+    {
+        "name": "Roscommon",
+        "abbreviation": "RN"
+    },
+    {
+        "name": "Sligo",
+        "abbreviation": "SO"
+    },
+    {
+        "name": "Tipperary",
+        "abbreviation": "TA"
+    },
+    {
+        "name": "Waterford",
+        "abbreviation": "WD"
+    },
+    {
+        "name": "Westmeath",
+        "abbreviation": "WH"
+    },
+    {
+        "name": "Wexford",
+        "abbreviation": "WX"
+    },
+    {
+        "name": "Wicklow",
+        "abbreviation": "WW"
+    }
+]

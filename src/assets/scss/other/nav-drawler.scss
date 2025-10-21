@@ -1,0 +1,221 @@
+.divider-title {
+    padding-right: 8%;
+    color: #3b4044 !important;
+}
+.divider-content {
+    background-color: #3b4044 !important;
+    border-color: #3b4044 !important;
+}
+.list-icon {
+    color: #607D8B !important;
+}
+.notification-item {
+  position: relative;
+  padding-right: 40px;
+  border-radius: 0;
+  .title-buttons{
+    max-height: 15px;
+    .v-badge__badge {
+      cursor: pointer;
+      a{
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  }
+  .layout {
+      background-color: #f3f5f6 !important;
+      margin-right: -40px;
+  }
+  .notification-card-title {
+      padding: 0 !important;
+  }
+  .notification-card-text {
+      padding: 0 99px 0 0 !important;
+      margin-right: 5px;
+      .notification-card-content {
+          margin: 16px 2px 16px 20px;
+          color: #92a0a8 !important;
+      }
+  }
+    &.v-card,
+    &.theme--light.v-card {
+      background-color: #8f9ea6;
+    }
+  .status-block {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 3;
+    border-radius: 0;
+    left: -40px;
+    width: 100%;
+    margin-left: 100%;
+    overflow: hidden;
+    background-color: #8f9ea6;
+    color: #fff;
+    &.v-card,
+    &.theme--light.v-card {
+      background-color: #8f9ea6;
+    }
+      .open-close-status {
+        top: 5px;
+        right: 20px;
+        left: auto;
+        bottom: auto;
+        text-decoration: none;
+        .v-icon {
+          display: block;
+        }
+      }
+  }
+  .col-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 100%;
+    text-decoration: none;
+    float: left;
+    &.v-card {
+      border-radius: 0;
+    }
+  }
+  .open-close-status {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: background 0.3s ease;
+    .v-icon {
+      display: none;
+    }
+    &:hover {
+      background: rgba(#000, 0.1);
+    }
+  }
+
+  .popup-status {
+    color: #fff;
+    width: 95%;
+    overflow: hidden;
+    position: relative;
+    //display: none;
+    //min-width: 75vw;
+
+    font-size: 16px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: stretch;
+    align-items: stretch;
+    &.v-card__text {
+      padding: 0;
+    }
+    .ttl {
+      font-size: 17px;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+    .text-wrap {
+      padding: 0 5px;
+      flex: 1 1 auto;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      &.info-list {
+        padding-top: 10px;
+      }
+    }
+    p {
+      margin: 0 0 15px 10px;
+    }
+  }
+  .info-list {
+    float: left;
+    opacity: 0.55;
+    li {
+      float: left;
+      margin: 0 25px 0 0;
+    }
+  }
+  .status-list {
+    float: right;
+    display: flex;
+    align-items: center;
+    li {
+      padding: 5px 25px 5px;
+      vertical-align: top;
+      position: relative;
+      &:after {
+        content: '';
+        border-left: 1px solid #fff;
+        height: 30px;
+        right: 0;
+        top: 50%;
+        position: absolute;
+        margin-top: -15px;
+      }
+      &:last-child {
+        padding-right: 0;
+        &:after {
+          display: none;
+        }
+      }
+    }
+    .v-icon {
+      margin: 0 5px 0 0;
+    }
+    a {
+      color: #fff;
+      &:hover {
+        text-shadow: none;
+      }
+    }
+    .dealers-onboarding-checkbox .v-label {
+      color: #fff;
+      margin-right: 0;
+      margin-top: 0;
+    }
+    .v-input--selection-controls {
+      margin: 0;
+    }
+    .v-input--selection-controls .v-input__slot {
+      margin: 0;
+    }
+    .v-messages {
+      display: none;
+    }
+  }
+  .bottom-box {
+    overflow: hidden;
+  }
+}
+
+.notification-list-content {
+    margin: -13px;
+}
+.notification-list-tile {
+    margin-bottom: 10px;
+}
+.notification-list-footer, .notification-list-header {
+    margin: -8px;
+}
+.v-list__group__header--active .v-list__group__header__append-icon .v-icon {
+    -webkit-transform: rotate(90deg) !important;
+    transform: rotate(90deg) !important;
+    color: white !important;
+}
+.real-activity .v-list__group__header__append-icon .v-icon {
+   color: white !important;
+}
+.non-activity .v-list__group__header .v-list__group__header__append-icon .v-icon, .application .theme--light.non-activity {
+    color: #a7aaad !important;
+}
+.v-toolbar {
+    box-shadow: 0px 0px 0px 0px rgba(0,0,0,0.2) !important;
+}

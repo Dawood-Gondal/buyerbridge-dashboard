@@ -1,0 +1,35 @@
+.svg-icon {
+    align-items: center;
+    display: inline-flex;
+    justify-content: center;
+    //transition: .3s cubic-bezier(.25,.8,.5,1);
+    vertical-align: text-bottom;
+    width: 16px;
+    height: 16px;
+    color: inherit;
+    //vertical-align: middle;
+    fill: none;
+    stroke: currentColor;
+}
+
+.svg-fill {
+    fill: currentColor;
+    stroke: none;
+}
+
+.svg-up {
+    /* default */
+    transform: rotate(0deg);
+}
+
+.svg-right {
+    transform: rotate(90deg);
+}
+
+.svg-down {
+    transform: rotate(180deg);
+}
+
+.svg-left {
+    transform: rotate(-90deg);
+}
